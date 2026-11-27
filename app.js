@@ -323,7 +323,27 @@ const PICTURE_LEARNING_STORIES=[
   {image:'assets/picture-learning/ferry-dock-sheet.jpg',frame:0,sample:'Three travelers approach a ferry in the fog with bags, a bicycle, and a cart.',sampleZh:'三位旅客帶著行李、自行車和推車，在霧中走向渡輪。'},
   {image:'assets/picture-learning/ferry-dock-sheet.jpg',frame:1,sample:'One person points toward the ferry while the others look ahead.',sampleZh:'其中一人指向渡輪，另外兩人看向前方。'},
   {image:'assets/picture-learning/ferry-dock-sheet.jpg',frame:2,sample:'They stop to search one of the bags before moving on.',sampleZh:'他們停下來翻找其中一個袋子。'},
-  {image:'assets/picture-learning/ferry-dock-sheet.jpg',frame:3,sample:'They continue toward the ferry, but it is unclear whether they found what they needed.',sampleZh:'他們繼續走向渡輪，但不確定是否找到了需要的東西。'}]}
+  {image:'assets/picture-learning/ferry-dock-sheet.jpg',frame:3,sample:'They continue toward the ferry, but it is unclear whether they found what they needed.',sampleZh:'他們繼續走向渡輪，但不確定是否找到了需要的東西。'}]},
+ {id:'market-scale',panels:[
+  {image:'assets/picture-learning/market-scale-sheet.jpg',frame:0,sample:'A shopper holds up two vegetables and looks from one to the other.',sampleZh:'一位顧客拿起兩種蔬菜，來回比較。'},
+  {image:'assets/picture-learning/market-scale-sheet.jpg',frame:1,sample:'The seller gestures toward both crates, as if explaining the difference.',sampleZh:'攤販比了比兩箱蔬菜，像是在說明它們的差別。'},
+  {image:'assets/picture-learning/market-scale-sheet.jpg',frame:2,sample:'Another shopper points toward the counter. She may be making a suggestion.',sampleZh:'另一位顧客指向攤位，可能是在給建議。'},
+  {image:'assets/picture-learning/market-scale-sheet.jpg',frame:3,sample:'The first shopper puts one vegetable beside the scale and keeps holding the other.',sampleZh:'第一位顧客把一種蔬菜放在秤旁，手上還拿著另一種。'}]},
+ {id:'paper-folds',panels:[
+  {image:'assets/picture-learning/paper-folds-sheet.jpg',frame:0,sample:'Two people spread out a sheet of patterned paper between them.',sampleZh:'兩人把一張有圖案的紙攤在中間。'},
+  {image:'assets/picture-learning/paper-folds-sheet.jpg',frame:1,sample:'Each pair of hands folds the paper a different way.',sampleZh:'兩人各用不同方式摺紙。'},
+  {image:'assets/picture-learning/paper-folds-sheet.jpg',frame:2,sample:'One person points to a crease while the other holds a hand open.',sampleZh:'一個人指著摺痕，另一個人攤開手掌。'},
+  {image:'assets/picture-learning/paper-folds-sheet.jpg',frame:3,sample:'Two shapes sit side by side. One person seems to be opening up a fold again.',sampleZh:'兩個造型並排放著，其中一人似乎又把一處摺痕打開。'}]},
+ {id:'courtyard-seats',panels:[
+  {image:'assets/picture-learning/courtyard-seats-sheet.jpg',frame:0,sample:'Someone sets out a pair of chairs in the courtyard.',sampleZh:'有人在中庭擺了兩張椅子。'},
+  {image:'assets/picture-learning/courtyard-seats-sheet.jpg',frame:1,sample:'A second person arrives with a folded blanket.',sampleZh:'另一個人帶著摺好的毯子走過來。'},
+  {image:'assets/picture-learning/courtyard-seats-sheet.jpg',frame:2,sample:'They move the chairs toward the archway while someone watches from the steps.',sampleZh:'兩人把椅子往拱門移，台階上有人看著。'},
+  {image:'assets/picture-learning/courtyard-seats-sheet.jpg',frame:3,sample:'The three pause near the chairs. They may be settling in or waiting for someone.',sampleZh:'三人在椅子附近停下來，可能是準備坐一會兒，也可能是在等人。'}]},
+ {id:'group-photo',panels:[
+  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:0,sample:'Four people gather around a tripod. One of them is holding a folded cloth.',sampleZh:'四人圍在腳架旁，其中一人拿著摺好的布。'},
+  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:1,sample:'Two people lift the cloth while the others test the camera angle.',sampleZh:'兩人把布舉起來，另外兩人試拍攝角度。'},
+  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:2,sample:'Three people lean in toward the camera while someone gestures off to the side.',sampleZh:'三人靠近相機，另一人站在旁邊打手勢。'},
+  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:3,sample:'Three people stand close together while the fourth reaches toward the camera.',sampleZh:'三人靠在一起站，第四人伸手去碰相機。'}]}
 ];
 let pictureLearningMode='step',pictureLearningStoryIndex=0,pictureLearningPanelIndex=0,pictureLearningReveal=false,pictureLearningStreamTimer=null;
 function pictureLearningCurrentStory(){return PICTURE_LEARNING_STORIES[pictureLearningStoryIndex]||PICTURE_LEARNING_STORIES[0]}
