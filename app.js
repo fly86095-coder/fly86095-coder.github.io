@@ -343,7 +343,27 @@ const PICTURE_LEARNING_STORIES=[
   {image:'assets/picture-learning/group-photo-sheet.jpg',frame:0,sample:'Four people gather around a tripod. One of them is holding a folded cloth.',sampleZh:'四人圍在腳架旁，其中一人拿著摺好的布。'},
   {image:'assets/picture-learning/group-photo-sheet.jpg',frame:1,sample:'Two people lift the cloth while the others test the camera angle.',sampleZh:'兩人把布舉起來，另外兩人試拍攝角度。'},
   {image:'assets/picture-learning/group-photo-sheet.jpg',frame:2,sample:'Three people lean in toward the camera while someone gestures off to the side.',sampleZh:'三人靠近相機，另一人站在旁邊打手勢。'},
-  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:3,sample:'Three people stand close together while the fourth reaches toward the camera.',sampleZh:'三人靠在一起站，第四人伸手去碰相機。'}]}
+  {image:'assets/picture-learning/group-photo-sheet.jpg',frame:3,sample:'Three people stand close together while the fourth reaches toward the camera.',sampleZh:'三人靠在一起站，第四人伸手去碰相機。'}]},
+ {id:'sewing-buttons',panels:[
+  {image:'assets/picture-learning/sewing-buttons-sheet.jpg',frame:0,sample:'Two people lay out a blue piece of clothing and a few buttons.',sampleZh:'兩人把一件藍色衣物和幾顆鈕扣放在桌上。'},
+  {image:'assets/picture-learning/sewing-buttons-sheet.jpg',frame:1,sample:'They hold different buttons against the fabric to see how they look.',sampleZh:'兩人拿著不同的鈕扣對照布料，看看哪一顆更搭。'},
+  {image:'assets/picture-learning/sewing-buttons-sheet.jpg',frame:2,sample:'One person threads a needle while the other holds the fabric still.',sampleZh:'一人穿針，另一人扶住布料。'},
+  {image:'assets/picture-learning/sewing-buttons-sheet.jpg',frame:3,sample:'They hold up the fabric with two buttons side by side. Maybe they are trying out a new look.',sampleZh:'兩人拿起布料，兩顆鈕扣並排在一起。他們可能是想試試不同的搭配。'}]},
+ {id:'bowling-friends',panels:[
+  {image:'assets/picture-learning/bowling-friends-sheet.jpg',frame:0,sample:'Three friends gather beside the ball rack. One reaches for a purple ball.',sampleZh:'三位朋友聚在球架旁，其中一人伸手去拿紫色保齡球。'},
+  {image:'assets/picture-learning/bowling-friends-sheet.jpg',frame:1,sample:'One person rolls the ball down the lane as the others watch.',sampleZh:'一人把球滾向球道前方，其他人站在後面看。'},
+  {image:'assets/picture-learning/bowling-friends-sheet.jpg',frame:2,sample:'The ball reaches the pins, and a few of them start to tip over.',sampleZh:'保齡球撞到球瓶，有幾支開始倒下。'},
+  {image:'assets/picture-learning/bowling-friends-sheet.jpg',frame:3,sample:'Back at the rack, someone gestures while a friend reaches for another ball.',sampleZh:'回到球架旁，一人比著手勢，朋友則伸手去拿另一顆球。'}]},
+ {id:'record-shop-listen',panels:[
+  {image:'assets/picture-learning/record-shop-listen-sheet.jpg',frame:0,sample:'Two shoppers flip through records near the shop window.',sampleZh:'兩位顧客在店窗旁翻找唱片。'},
+  {image:'assets/picture-learning/record-shop-listen-sheet.jpg',frame:1,sample:'One holds up a record sleeve with a large circle on it. The other leans in for a closer look.',sampleZh:'一人拿起印有大圓形圖案的唱片封套，另一人湊近看。'},
+  {image:'assets/picture-learning/record-shop-listen-sheet.jpg',frame:2,sample:'The shop worker brings out a pair of headphones by the turntable.',sampleZh:'店員在唱盤旁拿出一副耳機。'},
+  {image:'assets/picture-learning/record-shop-listen-sheet.jpg',frame:3,sample:'One shopper tries the headphones while the other holds up a different sleeve.',sampleZh:'一人戴上耳機試聽，另一人拿起不同的唱片封套。'}]},
+ {id:'snow-sled-turns',panels:[
+  {image:'assets/picture-learning/snow-sled-turns-sheet.jpg',frame:0,sample:'Three people walk uphill in the snow, pulling a red sled behind them.',sampleZh:'三人走上雪坡，後面拖著一台紅色雪橇。'},
+  {image:'assets/picture-learning/snow-sled-turns-sheet.jpg',frame:1,sample:'They stop near the top. One person points while the others get the sled into position.',sampleZh:'他們在坡頂附近停下來。一人指向遠處，另外兩人把雪橇擺好。'},
+  {image:'assets/picture-learning/snow-sled-turns-sheet.jpg',frame:2,sample:'One person slides down the hill while two others watch from above.',sampleZh:'一人坐雪橇滑下坡，另外兩人從上方看著。'},
+  {image:'assets/picture-learning/snow-sled-turns-sheet.jpg',frame:3,sample:'At the bottom of the hill, one person offers the rope to another. They might be taking turns.',sampleZh:'到了坡底，一人把拉繩遞給另一人。看起來他們可能正準備輪流玩。'}]}
 ];
 let pictureLearningMode='step',pictureLearningStoryIndex=0,pictureLearningPanelIndex=0,pictureLearningReveal=false,pictureLearningStreamTimer=null;
 function pictureLearningCurrentStory(){return PICTURE_LEARNING_STORIES[pictureLearningStoryIndex]||PICTURE_LEARNING_STORIES[0]}
